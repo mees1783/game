@@ -9,5 +9,13 @@
   "start_url": "/",
   "theme_color": "#14243c",
   "id": "/game/",
-  "description": "Speel MEES BATTLE ROYALE! Verzamel wapens, versla vijanden en overleef de storm."
+  "description": "Speel MEES BATTLE ROYALE! Verzamel wapens, versla vijanden en overleef de storm.",
+  "icons": [
+  {
+    "src": "SplashScreen.scale-400.png",
+    "sizes": "512x512",
+    "type": "image/png",
+    "purpose": "any"
+  }
+]
 }
