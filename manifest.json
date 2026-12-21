@@ -1,0 +1,13 @@
+{
+  "background_color": "#101e35",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "MEES BATTLE ROYALE",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "MEES BR",
+  "start_url": "/",
+  "theme_color": "#14243c",
+  "id": "/game/",
+  "description": "Speel MEES BATTLE ROYALE! Verzamel wapens, versla vijanden en overleef de storm."
+}
